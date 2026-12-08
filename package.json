@@ -2,6 +2,9 @@
   "name": "alexa-skill-lambda",
   "version": "1.0.0",
   "description": "Alexa skill implemented as AWS lambda function",
+  "engines": {
+    "node": ">=26"
+  },
   "main": "index.js",
   "scripts": {
     "test": "mocha test/**/*-test.js",
@@ -10,8 +13,8 @@
     "lint:fix": "standard --verbose --fix"
   },
   "dependencies": {
-    "ask-sdk-core": "^2.10.2",
-    "ask-sdk-model": "^1.35.1",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.86.0",
     "request": "^2.88.2",
     "request-promise-native": "^1.0.9"
   },

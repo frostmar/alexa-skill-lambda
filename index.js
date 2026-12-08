@@ -118,7 +118,7 @@ const STOP_MESSAGE = 'Goodbye!'
 
 const skillBuilder = Alexa.SkillBuilders.custom()
 
-exports.handler = skillBuilder
+const skill = skillBuilder
   .addRequestHandlers(
     GetTemperatureHandler,
     GetHumidityHandler,
@@ -128,4 +128,6 @@ exports.handler = skillBuilder
     SessionEndedRequestHandler
   )
   .addErrorHandlers(ErrorHandler)
-  .lambda()
+  .create()
+
+exports.handler = async (event, context) => skill.invoke(event, context)
